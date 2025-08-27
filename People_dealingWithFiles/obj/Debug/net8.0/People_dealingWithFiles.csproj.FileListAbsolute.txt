@@ -1,0 +1,14 @@
+E:\Problems_Solver_Bootcamp\VS_projects\People_dealingWithFiles\bin\Debug\net8.0\People_dealingWithFiles.exe
+E:\Problems_Solver_Bootcamp\VS_projects\People_dealingWithFiles\bin\Debug\net8.0\People_dealingWithFiles.deps.json
+E:\Problems_Solver_Bootcamp\VS_projects\People_dealingWithFiles\bin\Debug\net8.0\People_dealingWithFiles.runtimeconfig.json
+E:\Problems_Solver_Bootcamp\VS_projects\People_dealingWithFiles\bin\Debug\net8.0\People_dealingWithFiles.dll
+E:\Problems_Solver_Bootcamp\VS_projects\People_dealingWithFiles\bin\Debug\net8.0\People_dealingWithFiles.pdb
+E:\Problems_Solver_Bootcamp\VS_projects\People_dealingWithFiles\obj\Debug\net8.0\People_dealingWithFiles.GeneratedMSBuildEditorConfig.editorconfig
+E:\Problems_Solver_Bootcamp\VS_projects\People_dealingWithFiles\obj\Debug\net8.0\People_dealingWithFiles.AssemblyInfoInputs.cache
+E:\Problems_Solver_Bootcamp\VS_projects\People_dealingWithFiles\obj\Debug\net8.0\People_dealingWithFiles.AssemblyInfo.cs
+E:\Problems_Solver_Bootcamp\VS_projects\People_dealingWithFiles\obj\Debug\net8.0\People_dealingWithFiles.csproj.CoreCompileInputs.cache
+E:\Problems_Solver_Bootcamp\VS_projects\People_dealingWithFiles\obj\Debug\net8.0\People_dealingWithFiles.dll
+E:\Problems_Solver_Bootcamp\VS_projects\People_dealingWithFiles\obj\Debug\net8.0\refint\People_dealingWithFiles.dll
+E:\Problems_Solver_Bootcamp\VS_projects\People_dealingWithFiles\obj\Debug\net8.0\People_dealingWithFiles.pdb
+E:\Problems_Solver_Bootcamp\VS_projects\People_dealingWithFiles\obj\Debug\net8.0\People_dealingWithFiles.genruntimeconfig.cache
+E:\Problems_Solver_Bootcamp\VS_projects\People_dealingWithFiles\obj\Debug\net8.0\ref\People_dealingWithFiles.dll
